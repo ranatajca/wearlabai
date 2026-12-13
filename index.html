@@ -1231,7 +1231,7 @@ function bindDemoVideo(){const el=$("#dvCal");if(!el||!FUNNEL.calendar)return;le
   const fb=()=>{el.classList.remove("on");el.innerHTML=`<div><b>The calendar did not load</b><p style="color:#666;font-size:.88rem;margin-top:8px"><a href="${FUNNEL.calendar}" target="_blank" rel="noopener" style="text-decoration:underline">Open the booking page</a></p></div>`};
   const go=()=>{try{el.innerHTML="";el.classList.add("on");const o={url:FUNNEL.calendar,parentElement:el,resize:true};if(n||em){o.prefill={};if(n)o.prefill.name=n;if(em)o.prefill.email=em}window.Calendly.initInlineWidget(o)}catch(_){fb()}};
   if(window.Calendly){go();return}const s=document.createElement("script");s.src="https://assets.calendly.com/assets/external/widget.js";s.async=true;s.onload=go;s.onerror=fb;document.head.appendChild(s)}
-addEventListener("message",e=>{if(e.origin==="https://calendly.com"&&e.data&&e.data.event==="calendly.event_scheduled"&&current==="demo-video")setTimeout(()=>{location.hash="thank-you"},1200)});
+addEventListener("message",e=>{if(e.origin==="https://calendly.com"&&e.data&&e.data.event==="calendly.event_scheduled"&&current==="demo-video"){let em="";try{em=sessionStorage.getItem("wl_email")||""}catch(_){}if(em)sendLead({email:em,custom_attributes:{booked_call:"yes"}});setTimeout(()=>{location.hash="thank-you"},1500)}});
 
 /* ================= HOME ================= */
 const ROLES=[
