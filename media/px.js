@@ -1,0 +1,3 @@
+/* Meta Pixel. Automatic collection is off: it sends only the events below, never names, emails, files or order links. */
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+window.PX=["29508283268799380"];PX.forEach(function(id){fbq('set','autoConfig',false,id);fbq('init',id)});

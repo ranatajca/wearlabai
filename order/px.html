@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>.</title><script src="/media/px.js"></script><script>
+/* Loaded in a hidden frame by the order page, so the customer's private order link is never sent to Meta. */
+const q=new URLSearchParams(location.search),v=+q.get("v"),n=(q.get("n")||"").replace(/\D/g,""),e=q.get("e");
+if(v>0&&n&&(e==="Purchase"||e==="InitiateCheckout"))fbq("track",e,{value:v,currency:"USD",content_name:"Tech pack"},{eventID:e+"-"+n});
+</script>
