@@ -1,0 +1,23 @@
+﻿Style no.,Style,Code,Point of measure,How to measure,Unit,Sample size,XS,S,M,L,XL,XXL,Tolerance +/-
+WL-1003-1,Utility Hoodie,A,Chest width,"Flat, straight across from side seam to side seam, 1 in below armhole",in,M,20,21,22,23,24,25,0.5
+WL-1003-1,Utility Hoodie,B,Body length,"Front, from high point of shoulder (HPS) at neck seam straight down to bottom edge of hem rib",in,M,26.5,27.25,28,28.75,29.5,30.25,0.5
+WL-1003-1,Utility Hoodie,C,"Hem width, relaxed","Flat, straight across bottom edge of hem rib, edge to edge, rib not stretched",in,M,16.5,17.5,18.5,19.5,20.5,21.5,0.5
+WL-1003-1,Utility Hoodie,D,Hem rib height,From rib joining seam to bottom folded edge,in,M,2.75,2.75,2.75,2.75,2.75,2.75,0.125
+WL-1003-1,Utility Hoodie,E,Across shoulder,"Back, straight from shoulder point to shoulder point at armhole seams",in,M,18,18.75,19.5,20.25,21,21.75,0.375
+WL-1003-1,Utility Hoodie,F,Shoulder drop,Vertical distance from HPS level line to shoulder point at armhole seam,in,M,1.5,1.625,1.75,1.875,2,2.125,0.25
+WL-1003-1,Utility Hoodie,G,"Armhole, straight","Flat, straight from shoulder point to underarm seam junction",in,M,9.25,9.625,10,10.375,10.75,11.125,0.25
+WL-1003-1,Utility Hoodie,H,Sleeve length,"From shoulder point at armhole seam along outer edge of sleeve to cuff edge, cuff included",in,M,23.75,24.125,24.5,24.875,25.25,25.625,0.375
+WL-1003-1,Utility Hoodie,I,Upper sleeve width,"Flat, 1 in below underarm, square to sleeve fold, edge to edge",in,M,8,8.375,8.75,9.125,9.5,9.875,0.25
+WL-1003-1,Utility Hoodie,J,"Cuff opening, relaxed","Flat, straight across bottom edge of cuff, rib not stretched",in,M,3.25,3.375,3.5,3.625,3.75,3.875,0.25
+WL-1003-1,Utility Hoodie,K,Cuff height,From cuff joining seam to bottom folded edge,in,M,2.75,2.75,2.75,2.75,2.75,2.75,0.125
+WL-1003-1,Utility Hoodie,L,Neck width,Straight from HPS to HPS at hood neck seam,in,M,7,7.25,7.5,7.75,8,8.25,0.25
+WL-1003-1,Utility Hoodie,M,Front neck drop,Vertical from HPS level line to hood neck seam at center front,in,M,3.25,3.375,3.5,3.625,3.75,3.875,0.25
+WL-1003-1,Utility Hoodie,N,Back neck drop,Vertical from HPS level line to hood neck seam at center back,in,M,0.75,0.75,0.75,0.75,0.75,0.75,0.125
+WL-1003-1,Utility Hoodie,O,Hood height,"Hood flat and folded at center seam, along front opening edge from top to neck seam at center front",in,M,13.5,13.75,14,14.25,14.5,14.75,0.375
+WL-1003-1,Utility Hoodie,P,Hood width,"Hood flat and folded at center seam, from front opening edge to center back seam at widest point, square to opening edge",in,M,9.5,9.75,10,10.25,10.5,10.75,0.25
+WL-1003-1,Utility Hoodie,Q,"Kangaroo pocket width, bottom","Full width, straight across pocket at hem rib seam",in,M,12,12.5,13,13.5,14,14.5,0.25
+WL-1003-1,Utility Hoodie,R,"Kangaroo pocket width, top","Full width, straight across top edge of pocket",in,M,7.5,8,8.5,9,9.5,10,0.25
+WL-1003-1,Utility Hoodie,S,Kangaroo pocket height,"At center front, from top edge of pocket to hem rib seam",in,M,8.5,8.5,8.5,8.5,8.5,8.5,0.25
+WL-1003-1,Utility Hoodie,T,Front shoulder panel depth,From HPS straight down to front panel seam,in,M,5.5,5.75,6,6.25,6.5,6.75,0.25
+WL-1003-1,Utility Hoodie,U,Back shoulder panel depth,From HPS straight down to back panel seam,in,M,5.5,5.75,6,6.25,6.5,6.75,0.25
+WL-1003-1,Utility Hoodie,V,Sleeve pocket zip opening,"Zip closed, from top stop to bottom stop",in,M,5.5,5.5,5.5,5.5,5.5,5.5,0.125
