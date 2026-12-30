@@ -9,6 +9,8 @@ const API="https://ligbaxiozykavrjsovxg.supabase.co/functions/v1/techpack",q=new
 async function api(p,b){let r;try{r=await fetch(API+p,b?{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)}:{})}catch{throw new Error("We could not reach our server. Check your connection and try again.")}const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||"Something went wrong. Please try again.");return j}
 const ST=[["looking","Pricing"],["quoted","Quote"],["making","Making it"],["delivered","Ready"]];
 const steps=s=>{const i=ST.findIndex(x=>x[0]===s);return`<ol class="steps">${ST.map((x,k)=>`<li class="${k<=i?"on":""}"${k===i?' aria-current="step"':""}>${x[1]}</li>`).join("")}</ol>`};
+/* the "Stop these emails" link */
+if(q.get("stop")){fetch(API+"/stop?t="+encodeURIComponent(t),{method:"POST"}).then(r=>{const n=document.createElement("div");n.className="card";n.setAttribute("role","status");n.innerHTML=r.ok?"<h2>You won’t get any more follow-up emails</h2><p style=\"margin:0\">Your design and price are still here if you want them.</p>":"<h2>That didn’t work</h2><p style=\"margin:0\">Please email <a href=\"mailto:sales@wearlab.io?subject=Stop%20emails\">sales@wearlab.io</a> and we’ll stop them.</p>";$("#m").before(n);n.style.maxWidth=getComputedStyle($("#m")).maxWidth;n.style.margin="24px auto 0"}).catch(()=>{})}
 let tries=0,last="";
 /* tell Meta about a checkout or a payment, once per order */
 const px=(e,o)=>{const k="px-"+e+"-"+o.no;try{if(localStorage.getItem(k))return;localStorage.setItem(k,"1")}catch{}const f=document.createElement("iframe");f.hidden=true;f.title="";f.src=`/order/px.html?e=${e}&v=${o.total/100}&n=${o.no}`;document.body.append(f)};
