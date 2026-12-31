@@ -1,23 +1,19 @@
 ﻿Style no.,Style,Code,Point of measure,How to measure,Unit,Sample size,XS,S,M,L,Tolerance +/-
-WL-1004-1,Rust Linen Wrap Dress,A,"Total length, back",From high point shoulder (HPS) straight down back to bottom of hem,in,S,47.25,47.75,48.25,48.75,0.5
-WL-1004-1,Rust Linen Wrap Dress,B,"Bodice length, back",From HPS straight down back to waistband top seam,in,S,15.5,15.75,16,16.25,0.25
-WL-1004-1,Rust Linen Wrap Dress,C,"Bodice length, front","From HPS straight down front to waistband top seam, following bust shape",in,S,16.25,16.5,16.75,17,0.25
-WL-1004-1,Rust Linen Wrap Dress,D,Skirt length,"At center back, from waistband bottom seam to bottom of hem",in,S,29.75,30,30.25,30.5,0.5
-WL-1004-1,Rust Linen Wrap Dress,E,Across shoulder,"Back, straight from armhole seam to armhole seam at shoulder points",in,S,13.75,14.25,14.75,15.25,0.25
-WL-1004-1,Rust Linen Wrap Dress,F,Neck width,"Straight from HPS to HPS, finished edge to finished edge",in,S,7,7.25,7.5,7.75,0.25
-WL-1004-1,Rust Linen Wrap Dress,G,Front neck drop,"Wrap closed and snapped, from HPS line straight down to V crossover point",in,S,6.75,7,7.25,7.5,0.25
-WL-1004-1,Rust Linen Wrap Dress,H,Back neck drop,From HPS line straight down to finished neck edge at center back,in,S,0.75,0.75,0.75,0.75,0.125
-WL-1004-1,Rust Linen Wrap Dress,I,Front neckline edge length,"Right front, along finished curved edge from HPS to waistband top seam, not stretched",in,S,19.5,20,20.5,21,0.25
-WL-1004-1,Rust Linen Wrap Dress,J,Bust width,"Wrap closed, straight across 1 in below armhole, side to side, half measure",in,S,17.5,18.5,19.5,20.5,0.5
-WL-1004-1,Rust Linen Wrap Dress,K,Waist width,"Wrap closed with front edges at side seams, across center of waistband, half measure",in,S,13.25,14.25,15.25,16.25,0.375
-WL-1004-1,Rust Linen Wrap Dress,L,Hip width,"Wrap closed, across skirt 8 in below waistband bottom seam, gathers relaxed, half measure",in,S,20.5,21.5,22.5,23.5,0.5
-WL-1004-1,Rust Linen Wrap Dress,M,Hem sweep,"Wrap closed, along hem from side seam to side seam, half measure",in,S,28,29,30,31,0.5
-WL-1004-1,Rust Linen Wrap Dress,N,Right front skirt hem width,Along hem from right side seam to finished curved wrap edge,in,S,8.75,9,9.25,9.5,0.375
-WL-1004-1,Rust Linen Wrap Dress,O,Front overlap at hem,"Wrap closed, along hem from curved right front edge to left underlap edge beneath",in,S,6,6,6,6,0.375
-WL-1004-1,Rust Linen Wrap Dress,P,"Armhole, straight","Straight from shoulder point to underarm seam, half measure",in,S,7.75,8,8.25,8.5,0.25
-WL-1004-1,Rust Linen Wrap Dress,Q,Sleeve length,"From shoulder point along outer sleeve to bottom of cuff, sleeve laid flat, puff not lifted",in,S,11.75,12,12.25,12.5,0.25
-WL-1004-1,Rust Linen Wrap Dress,R,Sleeve width at bicep,"1 in below underarm, perpendicular to sleeve fold, puff spread flat, half measure",in,S,9.25,9.5,9.75,10,0.25
-WL-1004-1,Rust Linen Wrap Dress,S,"Cuff opening, relaxed","Straight across cuff, elastic relaxed, half measure",in,S,4.75,5,5.25,5.5,0.25
-WL-1004-1,Rust Linen Wrap Dress,T,"Cuff opening, extended","Straight across cuff, elastic stretched until cuff fabric is flat, half measure",in,S,6.75,7,7.25,7.5,0.25
-WL-1004-1,Rust Linen Wrap Dress,U,Waistband height,"At center back, from top seam to bottom seam",in,S,2,2,2,2,0.125
-WL-1004-1,Rust Linen Wrap Dress,V,Long belt tie length,From left front waistband end to finished tie end; short tie is 26 in all sizes,in,S,39.25,40.25,41.25,42.25,0.5
+WL-1004-1,Rust Linen Wrap Dress,A,"Body length, HPS to hem","HPS straight down, wrapped and tied",in,S,46.75,47.25,47.75,48.25,0.5
+WL-1004-1,Rust Linen Wrap Dress,B,"Bodice, HPS to waistband",HPS straight down to upper waistband seam,in,S,17.5,17.75,18,18.25,0.25
+WL-1004-1,Rust Linen Wrap Dress,C,"Skirt, waistband to hem","Lower waistband seam to hem, at center back",in,S,27.5,27.75,28,28.25,0.5
+WL-1004-1,Rust Linen Wrap Dress,D,"Chest, 1 in below AH","Side to side, wrapped, snap closed",in,S,17,18,19,20,0.5
+WL-1004-1,Rust Linen Wrap Dress,E,"Waist, waistband center","Side to side, wrapped and tied",in,S,13.5,14.5,15.5,16.5,0.375
+WL-1004-1,Rust Linen Wrap Dress,F,"Hip, 8 in below band","Side to side, gathers relaxed, wrapped",in,S,18.5,19.5,20.5,21.5,0.5
+WL-1004-1,Rust Linen Wrap Dress,G,"Hem sweep, edge to edge","Side to side along hem curve, wrapped",in,S,23.5,24.5,25.5,26.5,0.5
+WL-1004-1,Rust Linen Wrap Dress,H,Across shoulder,"Back, shoulder point to shoulder point",in,S,14,14.5,15,15.5,0.25
+WL-1004-1,Rust Linen Wrap Dress,I,"Neck width, HPS to HPS","Straight across, finished edges",in,S,7.25,7.5,7.75,8,0.25
+WL-1004-1,Rust Linen Wrap Dress,J,"Front neck drop, HPS",HPS line straight down to wrap crossing,in,S,8.25,8.5,8.75,9,0.25
+WL-1004-1,Rust Linen Wrap Dress,K,"Back neck drop, HPS",HPS line down to center back edge,in,S,1,1,1,1,0.125
+WL-1004-1,Rust Linen Wrap Dress,L,"Wrap overlap, at hem",Outer wrap edge to underlap edge,in,S,6.5,6.75,7,7.25,0.5
+WL-1004-1,Rust Linen Wrap Dress,M,"Long tie, seam to end",Underlap waistband end to tie end,in,S,37.5,38.5,39.5,40.5,0.5
+WL-1004-1,Rust Linen Wrap Dress,N,"Armhole, straight","Shoulder point to underarm, straight",in,S,7.5,7.75,8,8.25,0.25
+WL-1004-1,Rust Linen Wrap Dress,O,"Sleeve, shoulder to cuff","Shoulder point to cuff edge, incl. cuff",in,S,12.75,13,13.25,13.5,0.25
+WL-1004-1,Rust Linen Wrap Dress,P,"Sleeve, 1 in below AH","Fold to underarm seam, gathers flat",in,S,9,9.5,10,10.5,0.25
+WL-1004-1,Rust Linen Wrap Dress,Q,"Cuff opening, relaxed","Edge to edge, elastic at rest",in,S,4.75,5,5.25,5.5,0.25
+WL-1004-1,Rust Linen Wrap Dress,R,"Cuff opening, extended","Edge to edge, elastic fully stretched",in,S,6.75,7,7.25,7.5,0.25
